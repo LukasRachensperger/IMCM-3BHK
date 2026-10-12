@@ -68,3 +68,9 @@ Post:
 Block-Editor bei WordPress ist kein WYSIWYG-Editor (What You See Is What You Get) 
 
 Supply Chain Attack  
+
+Taxonomie: hierachische Einordnung
+
+![alt text](image-3.png)
+
+Beispiel: ![alt text](image-4.png)
