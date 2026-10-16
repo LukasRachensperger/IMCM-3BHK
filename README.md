@@ -73,4 +73,8 @@ Taxonomie: hierachische Einordnung
 
 ![alt text](image-3.png)
 
-Beispiel: ![alt text](image-4.png)
+Beispiel: ![alt text](image-4.png)    
+
+![
+](image-5.png)
+![alt text](image-6.png)
