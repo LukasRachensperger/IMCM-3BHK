@@ -71,6 +71,9 @@ Supply Chain Attack
 
 Taxonomie: hierachische Einordnung
 
+Man erstellt Content-Silos unter anderem für Suchmaschinenoptimierung. Google "belohnt" Content-Silos.
+Content ist der wichtigste Faktor, um im Internet gefunden zu werden. 
+
 ![alt text](image-3.png)
 
 Beispiel: ![alt text](image-4.png)    
@@ -78,3 +81,7 @@ Beispiel: ![alt text](image-4.png)
 ![
 ](image-5.png)
 ![alt text](image-6.png)
+
+
+### Custom Post Types
+Für neue Datenfelder in der Datenbank werden keine neuen Spalten eingefügt, sondern die Informationen in die post_meta Datenbank bzw. Tabelle geschrieben. 
