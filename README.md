@@ -89,6 +89,7 @@ Für neue Datenfelder in der Datenbank werden keine neuen Spalten eingefügt, so
 ### Sprachmodelle
 Agent --> Modell und Harness
 
-Modell: Claude (Familie); Opus, Sonnet, Haiku, Fable
+Modell: Claude Opus, Sonnet, Haiku, Fable; Deepseek; Quen; ChatGPT Astra, Sol, Terra, Luna; Grok; Gemini
 
-Harness: Claude Code
+
+Harness: Claude Code; Deepseek Cursor; Quen Codex; Grok Build; ChatGPT Antigravity-CLI; Github Copilot; Opencode 
