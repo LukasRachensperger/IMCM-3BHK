@@ -85,3 +85,10 @@ Beispiel: ![alt text](image-4.png)
 
 ### Custom Post Types
 Für neue Datenfelder in der Datenbank werden keine neuen Spalten eingefügt, sondern die Informationen in die post_meta Datenbank bzw. Tabelle geschrieben. 
+
+### Sprachmodelle
+Agent --> Modell und Harness
+
+Modell: Claude (Familie); Opus, Sonnet, Haiku, Fable
+
+Harness: Claude Code
